@@ -1,6 +1,6 @@
 # 🖐️ Temple Run Hand Gesture Controller
 
-Control **Temple Run** with your hand gestures using your webcam — no keyboard needed!  
+Control game with your hand gestures using your webcam — no keyboard needed!  
 Built with Python, OpenCV, and MediaPipe's hand landmark detection.
 
 ---
