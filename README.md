@@ -85,20 +85,6 @@ pip install opencv-python mediapipe pyautogui numpy
 
 ---
 
-## 🖥️ Zone Layout
-
-```
-+---------------------------+
-|       |           |       |
-| LEFT  |  CENTER   | RIGHT |
-| <25%  |           | >75%  |
-|       |  JUMP or  |       |
-|       |  SLIDE    |       |
-+-------+-----------+-------+
-|         SLIDE ZONE        |
-|          (y > 70%)        |
-+---------------------------+
-```
 
 - Move hand to **left zone** → LEFT key
 - Move hand to **right zone** → RIGHT key
