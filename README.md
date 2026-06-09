@@ -40,14 +40,7 @@ Webcam Frame → MediaPipe Detection → Gesture Classification → Key Press
 
 ---
 
-## 🗂️ Project Structure
 
-```
-prj/
-├── pygame.py                # Main application
-├── hand_landmarker.task     # ML model (auto-downloaded on first run)
-├── requirements.txt         # Python dependencies
-└── README.md                # This file
 ```
 
 ---
